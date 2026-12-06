@@ -1,0 +1,17 @@
+name: LootDrops
+version: '1.0.0'
+main: dev.lootdrops.LootDropsPlugin
+api-version: '26.2'
+description: Mystical loot drops (double chest on obsidian) with an admin GUI.
+
+commands:
+  lootdrop:
+    description: Opens the loot drop admin GUI
+    usage: /lootdrop [spawn|reload]
+    aliases: [ld, lootdrops]
+    permission: lootdrops.admin
+
+permissions:
+  lootdrops.admin:
+    description: Allows using the loot drop GUI and commands
+    default: op

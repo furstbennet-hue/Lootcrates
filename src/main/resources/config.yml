@@ -1,0 +1,54 @@
+# ----------------------------------------------------------------------
+# LootDrops - config.yml
+# Everything you change in the /lootdrop GUI (center, radius, intervals,
+# loot) is stored in data.yml. This file only holds defaults and messages.
+# Use "&" color codes. Apply changes with /lootdrop reload.
+# ----------------------------------------------------------------------
+
+# Used only the first time the plugin starts (afterwards the GUI values in data.yml win)
+defaults:
+  radius: 500
+  auto-interval-minutes: 30      # 0 = automatic drops disabled
+  reveal-interval-minutes: 10
+
+# Drops never spawn closer to the center than this many blocks
+min-radius: 0
+
+# Automatic spawning pauses while this many drops are still unlooted
+max-active-drops: 5
+
+# Play the beacon activation sound when a drop appears
+spawn-effects: true
+
+# Height range for drops (clamped to the world's build limits). Drops can appear in caves,
+# inside solid rock, on the surface and high up in the sky.
+min-y: -64
+max-y: 320
+
+# Purple particle aura around every drop
+particles: true
+aura-radius: 3.5
+
+# Mystical beacon sound that loops around every drop
+sound:
+  enabled: true
+  range-blocks: 10        # how far away the sound can be heard
+  interval-ticks: 80      # 20 ticks = 1 second
+
+messages:
+  spawned: '&5&l[Loot Drop] &dA mysterious loot drop (#%id%) has appeared in &f%world%&d, somewhere within &f%radius% &dblocks of the center &f(X: %center_x%, Z: %center_z%)&d! Its coordinates will be revealed piece by piece, one every &f%minutes% &dminutes.'
+  reveal: '&5&l[Loot Drop] &7Drop #%id% &8» &7X: &f%x% &8| &7Y: &f%y% &8| &7Z: &f%z% &8(&7%step%/%steps% revealed&8)'
+  fully-revealed: '&5&l[Loot Drop] &dDrop #%id% is now fully revealed! &8» &7X: &f%x% &8| &7Y: &f%y% &8| &7Z: &f%z% &8(&7%world%&8)'
+  looted: '&5&l[Loot Drop] &7Drop #%id% has been looted.'
+  unknown: '???'
+  loot-saved: '&aLoot saved (%count% items).'
+  loot-empty: '&cThe loot is empty. Add items in the loot editor first.'
+  no-location: '&cCould not find a suitable location. Try another center or radius.'
+  world-missing: '&cThe configured world does not exist. Set the center again in the GUI.'
+  wrong-world-type: '&cLoot drops only work in overworld-type worlds.'
+  center-set: '&aCenter set to X: %x%, Z: %z% in %world%.'
+  removed-all: '&7Removed %count% active loot drops.'
+  spawn-started: '&7Searching for a spot...'
+  reloaded: '&aLootDrops reloaded.'
+  no-permission: '&cYou do not have permission.'
+  player-only: '&cThis command can only be used in game.'
